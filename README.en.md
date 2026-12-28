@@ -128,7 +128,7 @@ SQLite examples require preparing the native bridge first; the current single-st
 
 ## Local LLM Inference
 
-> The `llm_engine` local LLM inference and serving engine has moved to its own standalone repository: [`github.com/xulang-org/xllm`](https://github.com/xulang-org/xllm).
+> The `llm_engine` local LLM inference and serving engine has moved to its own standalone repository: [`github.com/xulang-org/xullm`](https://github.com/xulang-org/xullm).
 
 ## Mobile Phone Apps
 
