@@ -2,4 +2,4 @@ module: example/draw
 version: !ver 1.2.0
 xu: !ver 0.21.3
 require:
-  "github.com/xulang-org/examples/ui_demo": file:../shared
+  "github.com/xu-language/examples/ui_demo": file:../shared

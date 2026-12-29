@@ -80,7 +80,7 @@ and hit regions remain specific to this CYD board.
 The surface clips writes, validates RGB565 values and returns backend errors.
 The UI stops drawing after an error. A sixteen-pixel scratch row is allocated
 once; hardware rendering needs no full framebuffer or allocation per update.
-See the [display interface](https://github.com/xulang-org/xu/blob/main/src/embedded/display/README.md) for the
+See the [display interface](https://github.com/xu-language/xu/blob/main/src/embedded/display/README.md) for the
 adapter contract and portable framebuffer example.
 
 - **Wi-Fi:** preparation, connection, actual DHCP IP, gateway test result,
@@ -123,7 +123,7 @@ contain actual link/encryption/subscription flags, IP and gateway reply count.
 The [pure Xu agent](../mqtt_agent/README.md) sends commands and checks results.
 Supported operations are status, advertising start/stop, disconnect, keyboard,
 absolute mouse, consumer reports and release of tracked held reports. See the
-[envelope/report contract](https://github.com/xulang-org/xu/blob/main/src/embedded/bluetooth/control/README.md).
+[envelope/report contract](https://github.com/xu-language/xu/blob/main/src/embedded/bluetooth/control/README.md).
 Mouse reports are absolute `0..32767` little-endian X/Y (five bytes). Scale
 pixels with `hogp_scale_axis` and tap by move/press/release at the same point;
 `release.all` keeps that last point so the phone cursor is not dragged to the

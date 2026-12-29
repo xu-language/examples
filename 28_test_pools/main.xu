@@ -1,13 +1,13 @@
 @main
 
-redis #github.com/xulang-org/packages/redis
-memcached #github.com/xulang-org/packages/memcached
-nats #github.com/xulang-org/packages/nats
-mqtt #github.com/xulang-org/packages/mqtt
-elasticsearch #github.com/xulang-org/packages/elasticsearch
-s3 #github.com/xulang-org/packages/s3
-sqlite #github.com/xulang-org/packages/sqlite
-postgres #github.com/xulang-org/packages/postgres
+redis #github.com/xu-language/packages/redis
+memcached #github.com/xu-language/packages/memcached
+nats #github.com/xu-language/packages/nats
+mqtt #github.com/xu-language/packages/mqtt
+elasticsearch #github.com/xu-language/packages/elasticsearch
+s3 #github.com/xu-language/packages/s3
+sqlite #github.com/xu-language/packages/sqlite
+postgres #github.com/xu-language/packages/postgres
 #database/sql
 #time
 

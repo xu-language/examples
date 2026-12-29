@@ -1,6 +1,6 @@
 @main
 
-nats #github.com/xulang-org/packages/nats
+nats #github.com/xu-language/packages/nats
 #os
 
 fn main() int {

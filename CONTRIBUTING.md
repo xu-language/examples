@@ -1,6 +1,6 @@
 # 参与 XU examples 开发
 
-请遵守 [XU GitHub 仓库管理规范](https://github.com/xulang-org/xulang-org/blob/main/.github/REPOSITORY_RULES.md)。日常任务从 `dev` 建分支，通过 PR 合回；正式交付进入 `main`。后台门禁须按 [配置清单](https://github.com/xulang-org/xulang-org/blob/main/.github/GITHUB_SETTINGS.md) 单独启用。
+请遵守 [XU GitHub 仓库管理规范](https://github.com/xu-language/website/blob/main/.github/REPOSITORY_RULES.md)。日常任务从 `dev` 建分支，通过 PR 合回；正式交付进入 `main`。后台门禁须按 [配置清单](https://github.com/xu-language/website/blob/main/.github/GITHUB_SETTINGS.md) 单独启用。
 
 修改示例的源码、资源或模块内说明时，递增该示例最近模块根 `xu.xun` 的 `version:`；`xu:` 记录实际验收的 SDK。两者独立，根 `VERSION` 也不能代替示例模块版本。仅修改根贡献指南或 `.github/` 模板不修改示例模块版本。
 

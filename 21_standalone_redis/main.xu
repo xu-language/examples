@@ -1,6 +1,6 @@
 @main
 
-redis #github.com/xulang-org/packages/redis
+redis #github.com/xu-language/packages/redis
 #os
 
 fn demo_resp_encoding() {

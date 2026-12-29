@@ -1,8 +1,8 @@
 @main
 
 #strconv
-ecs #"github.com/xulang-org/nexus/ecs"
-fm #"github.com/xulang-org/nexus/foundation/math"
+ecs #"github.com/xu-language/nexus/ecs"
+fm #"github.com/xu-language/nexus/foundation/math"
 
 fn fmt_f(v f64) string {
     << strconv.format_float(v, 102, 2) >>> (err) {

@@ -1,6 +1,6 @@
 @main
 
-qdrant #github.com/xulang-org/packages/qdrant
+qdrant #github.com/xu-language/packages/qdrant
 #errors
 
 fn verify_qdrant_basic() {

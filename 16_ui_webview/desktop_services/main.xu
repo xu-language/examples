@@ -2,7 +2,7 @@
 #ui
 #ui/draw
 #ui/layout
-demo #"github.com/xulang-org/examples/ui_demo"
+demo #"github.com/xu-language/examples/ui_demo"
 
 fn caption(id int) string {
     if id == 0 { << "1 / Copy greeting" }

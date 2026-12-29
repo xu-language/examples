@@ -1,6 +1,6 @@
 @main
 
-postgres #github.com/xulang-org/packages/postgres
+postgres #github.com/xu-language/packages/postgres
 #database/sql/driver
 #context
 

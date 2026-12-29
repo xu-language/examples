@@ -1,6 +1,6 @@
 @main
 
-smtp #github.com/xulang-org/packages/smtp
+smtp #github.com/xu-language/packages/smtp
 #errors
 #strings
 

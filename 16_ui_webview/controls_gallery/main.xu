@@ -3,7 +3,7 @@
 #ui/draw
 #ui/layout
 #ui/widgets
-demo #"github.com/xulang-org/examples/ui_demo"
+demo #"github.com/xu-language/examples/ui_demo"
 
 fn rect(x f64, y f64, width f64, height f64) layout.Rect{
     << layout.Rect{x: x, y: y, width: width, height: height}

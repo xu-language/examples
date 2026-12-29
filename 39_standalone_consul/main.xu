@@ -1,6 +1,6 @@
 @main
 
-consul #github.com/xulang-org/packages/consul
+consul #github.com/xu-language/packages/consul
 #errors
 
 fn verify_consul_basic() {

@@ -3,4 +3,4 @@ version: !ver 0.1.0
 xu: !ver 0.21.3
 
 require:
-  "github.com/xulang-org/nexus": file:../../nexus
+  "github.com/xu-language/nexus": file:../../nexus

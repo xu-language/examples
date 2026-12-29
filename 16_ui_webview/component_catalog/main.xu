@@ -4,7 +4,7 @@
 #ui/draw
 #time
 #math
-demo #"github.com/xulang-org/examples/ui_demo"
+demo #"github.com/xu-language/examples/ui_demo"
 
 // The model contains business choices and screen-local handles only.
 struct Model{

@@ -1,6 +1,6 @@
 @main
 
-rabbitmq #github.com/xulang-org/packages/rabbitmq
+rabbitmq #github.com/xu-language/packages/rabbitmq
 #errors
 
 fn verify_rabbitmq_basic() {

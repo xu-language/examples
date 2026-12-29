@@ -132,7 +132,7 @@ SQLite 示例须先准备原生桥，当前一步链接流程仅支持 macOS，�
 
 ## 本地 LLM 推理
 
-> 本地大模型推理与服务引擎 `llm_engine` 已独立为 [`github.com/xulang-org/xullm`](https://github.com/xulang-org/xullm) 仓库。
+> 本地大模型推理与服务引擎 `llm_engine` 已独立为 [`github.com/xu-language/xullm`](https://github.com/xu-language/xullm) 仓库。
 
 ## 移动端 Phone 应用
 

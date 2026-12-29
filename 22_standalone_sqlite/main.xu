@@ -1,7 +1,7 @@
 @main
 
 #database/sql/driver
-sqlite #github.com/xulang-org/packages/sqlite
+sqlite #github.com/xu-language/packages/sqlite
 #os
 #strings
 

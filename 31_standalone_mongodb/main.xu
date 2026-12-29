@@ -1,6 +1,6 @@
 @main
 
-mongodb #github.com/xulang-org/packages/mongodb
+mongodb #github.com/xu-language/packages/mongodb
 #errors
 
 fn verify_mongodb_hello() {

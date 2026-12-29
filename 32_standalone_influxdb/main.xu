@@ -1,6 +1,6 @@
 @main
 
-influxdb #github.com/xulang-org/packages/influxdb
+influxdb #github.com/xu-language/packages/influxdb
 #errors
 
 fn verify_influxdb_health() {

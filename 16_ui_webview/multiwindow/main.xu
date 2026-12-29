@@ -1,7 +1,7 @@
 @main
 #ui
 #ui/draw
-demo #"github.com/xulang-org/examples/ui_demo"
+demo #"github.com/xu-language/examples/ui_demo"
 
 fn paint(window ui.Window,count int) int {
     context := draw.window_context(&window) >>>

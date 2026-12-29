@@ -2,12 +2,12 @@
 
 #os
 #strings
-color #"github.com/xulang-org/xum/core/color"
-media #"github.com/xulang-org/xum/core/media"
-rational #"github.com/xulang-org/xum/core/rational"
-subtitle #"github.com/xulang-org/xum/format/subtitle"
-compiler #"github.com/xulang-org/xum/graph/compiler"
-dsl #"github.com/xulang-org/xum/graph/dsl"
+color #"github.com/xu-language/xum/core/color"
+media #"github.com/xu-language/xum/core/media"
+rational #"github.com/xu-language/xum/core/rational"
+subtitle #"github.com/xu-language/xum/format/subtitle"
+compiler #"github.com/xu-language/xum/graph/compiler"
+dsl #"github.com/xu-language/xum/graph/dsl"
 
 fn remove_quiet(p string) {
     os.remove(p) >>> (err) {

@@ -1,6 +1,6 @@
 @main
 
-s3 #github.com/xulang-org/packages/s3
+s3 #github.com/xu-language/packages/s3
 #errors
 
 fn verify_sigv4_calc() {

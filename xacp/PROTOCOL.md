@@ -613,27 +613,27 @@ and historical proposals do not imply additional operations or guarantees.
 
 ## 11. Source and evidence map
 
-The implementation lives in the `xulang-org/xu` repository (`dev` branch):
+The implementation lives in the `xu-language/xu` repository (`dev` branch):
 
 | Area | Implementation |
 | --- | --- |
-| Schema, limits, lifecycle, permissions, SHA-256 nonce registry | [src/xacp/mod.xu](https://github.com/xulang-org/xu/blob/dev/src/xacp/mod.xu) |
-| Framing, strict XUN v0.2.0-dev responses, `decode_scalar`, dispatch, clocks | [src/xacp/stdio.xu](https://github.com/xulang-org/xu/blob/dev/src/xacp/stdio.xu) |
-| Jobs, registration, request timer, non-blocking `ActiveRecord`, tree/actions | [src/xacp/marshal.xu](https://github.com/xulang-org/xu/blob/dev/src/xacp/marshal.xu), [src/xacp/ui.xu](https://github.com/xulang-org/xu/blob/dev/src/xacp/ui.xu), [src/xacp/record.xu](https://github.com/xulang-org/xu/blob/dev/src/xacp/record.xu), [src/ui/widgets/screen.xu](https://github.com/xulang-org/xu/blob/dev/src/ui/widgets/screen.xu) |
-| Redaction, PNG/files, private native sink | [src/xacp/screenshot.xu](https://github.com/xulang-org/xu/blob/dev/src/xacp/screenshot.xu), [src/ui/host/xu_ui_xacp.inc](https://github.com/xulang-org/xu/blob/dev/src/ui/host/xu_ui_xacp.inc), [src/image/png/bytes.xu](https://github.com/xulang-org/xu/blob/dev/src/image/png/bytes.xu) |
-| Output snapshots and write hooks | [src/xacp/output.xu](https://github.com/xulang-org/xu/blob/dev/src/xacp/output.xu), [src/runtime/core/host_xacp.xu](https://github.com/xulang-org/xu/blob/dev/src/runtime/core/host_xacp.xu) |
-| Discovery, build/startup integration, CLI (`xu-xacp`) | [src/xacp/startup.xu](https://github.com/xulang-org/xu/blob/dev/src/xacp/startup.xu), [src/xu/driver/xacp.xu](https://github.com/xulang-org/xu/blob/dev/src/xu/driver/xacp.xu), [src/cmd/xacp/main.xu](https://github.com/xulang-org/xu/blob/dev/src/cmd/xacp/main.xu) |
-| Timed reads and Windows probe | [src/os/socket.xu](https://github.com/xulang-org/xu/blob/dev/src/os/socket.xu) |
+| Schema, limits, lifecycle, permissions, SHA-256 nonce registry | [src/xacp/mod.xu](https://github.com/xu-language/xu/blob/dev/src/xacp/mod.xu) |
+| Framing, strict XUN v0.2.0-dev responses, `decode_scalar`, dispatch, clocks | [src/xacp/stdio.xu](https://github.com/xu-language/xu/blob/dev/src/xacp/stdio.xu) |
+| Jobs, registration, request timer, non-blocking `ActiveRecord`, tree/actions | [src/xacp/marshal.xu](https://github.com/xu-language/xu/blob/dev/src/xacp/marshal.xu), [src/xacp/ui.xu](https://github.com/xu-language/xu/blob/dev/src/xacp/ui.xu), [src/xacp/record.xu](https://github.com/xu-language/xu/blob/dev/src/xacp/record.xu), [src/ui/widgets/screen.xu](https://github.com/xu-language/xu/blob/dev/src/ui/widgets/screen.xu) |
+| Redaction, PNG/files, private native sink | [src/xacp/screenshot.xu](https://github.com/xu-language/xu/blob/dev/src/xacp/screenshot.xu), [src/ui/host/xu_ui_xacp.inc](https://github.com/xu-language/xu/blob/dev/src/ui/host/xu_ui_xacp.inc), [src/image/png/bytes.xu](https://github.com/xu-language/xu/blob/dev/src/image/png/bytes.xu) |
+| Output snapshots and write hooks | [src/xacp/output.xu](https://github.com/xu-language/xu/blob/dev/src/xacp/output.xu), [src/runtime/core/host_xacp.xu](https://github.com/xu-language/xu/blob/dev/src/runtime/core/host_xacp.xu) |
+| Discovery, build/startup integration, CLI (`xu-xacp`) | [src/xacp/startup.xu](https://github.com/xu-language/xu/blob/dev/src/xacp/startup.xu), [src/xu/driver/xacp.xu](https://github.com/xu-language/xu/blob/dev/src/xu/driver/xacp.xu), [src/cmd/xacp/main.xu](https://github.com/xu-language/xu/blob/dev/src/cmd/xacp/main.xu) |
+| Timed reads and Windows probe | [src/os/socket.xu](https://github.com/xu-language/xu/blob/dev/src/os/socket.xu) |
 
-Executable regression contracts in `xulang-org/xu/scripts/`:
-[xacp_smoke.py](https://github.com/xulang-org/xu/blob/dev/scripts/xacp_smoke.py),
-[xacp_screen_marshal_smoke.py](https://github.com/xulang-org/xu/blob/dev/scripts/xacp_screen_marshal_smoke.py),
-[xacp_screenshot_smoke.py](https://github.com/xulang-org/xu/blob/dev/scripts/xacp_screenshot_smoke.py) (Linux Cairo/Pango & macOS CoreGraphics headless raster fixtures),
-[xacp_ui_record_smoke.py](https://github.com/xulang-org/xu/blob/dev/scripts/xacp_ui_record_smoke.py),
-[xacp_proc_output_smoke.py](https://github.com/xulang-org/xu/blob/dev/scripts/xacp_proc_output_smoke.py),
-[xacp_write_timeout_smoke.py](https://github.com/xulang-org/xu/blob/dev/scripts/xacp_write_timeout_smoke.py),
-[fd_wait_read_smoke.py](https://github.com/xulang-org/xu/blob/dev/scripts/fd_wait_read_smoke.py),
-[xacp_frame.py](https://github.com/xulang-org/xu/blob/dev/scripts/xacp_frame.py),
-[xacp_frame_fuzz.py](https://github.com/xulang-org/xu/blob/dev/scripts/xacp_frame_fuzz.py), and
-[xacp_cross_protocol_probe.py](https://github.com/xulang-org/xu/blob/dev/scripts/xacp_cross_protocol_probe.py).
+Executable regression contracts in `xu-language/xu/scripts/`:
+[xacp_smoke.py](https://github.com/xu-language/xu/blob/dev/scripts/xacp_smoke.py),
+[xacp_screen_marshal_smoke.py](https://github.com/xu-language/xu/blob/dev/scripts/xacp_screen_marshal_smoke.py),
+[xacp_screenshot_smoke.py](https://github.com/xu-language/xu/blob/dev/scripts/xacp_screenshot_smoke.py) (Linux Cairo/Pango & macOS CoreGraphics headless raster fixtures),
+[xacp_ui_record_smoke.py](https://github.com/xu-language/xu/blob/dev/scripts/xacp_ui_record_smoke.py),
+[xacp_proc_output_smoke.py](https://github.com/xu-language/xu/blob/dev/scripts/xacp_proc_output_smoke.py),
+[xacp_write_timeout_smoke.py](https://github.com/xu-language/xu/blob/dev/scripts/xacp_write_timeout_smoke.py),
+[fd_wait_read_smoke.py](https://github.com/xu-language/xu/blob/dev/scripts/fd_wait_read_smoke.py),
+[xacp_frame.py](https://github.com/xu-language/xu/blob/dev/scripts/xacp_frame.py),
+[xacp_frame_fuzz.py](https://github.com/xu-language/xu/blob/dev/scripts/xacp_frame_fuzz.py), and
+[xacp_cross_protocol_probe.py](https://github.com/xu-language/xu/blob/dev/scripts/xacp_cross_protocol_probe.py).
 Test source describes coverage, not proof of execution on every platform.

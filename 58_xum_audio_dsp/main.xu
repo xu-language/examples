@@ -3,9 +3,9 @@
 #math
 #os
 #strconv
-beats #"github.com/xulang-org/xum/dsp/beats"
-loudness #"github.com/xulang-org/xum/dsp/loudness"
-wav #"github.com/xulang-org/xum/format/wav"
+beats #"github.com/xu-language/xum/dsp/beats"
+loudness #"github.com/xu-language/xum/dsp/loudness"
+wav #"github.com/xu-language/xum/format/wav"
 
 fn fmt_f(v f64) string {
     << strconv.format_float(v, 102, 2) >>> (err) {

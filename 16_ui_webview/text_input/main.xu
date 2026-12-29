@@ -3,7 +3,7 @@
 #ui/draw
 #ui/layout
 #math
-demo #"github.com/xulang-org/examples/ui_demo"
+demo #"github.com/xu-language/examples/ui_demo"
 
 fn paint(context &draw.Context,frame $&draw.Frame,input &ui.TextInput) int {
     state := input.snapshot() >>>

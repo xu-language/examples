@@ -19,6 +19,6 @@ ANDROID_HOME=/path/to/android-sdk JAVA_HOME=/path/to/jdk \
   build/counter-android/build.sh
 ```
 
-See [Phone prerequisites and boundaries](https://github.com/xulang-org/xu/blob/main/src/ui/host/phone/README.md) for prerequisites, signing and the supported UI
+See [Phone prerequisites and boundaries](https://github.com/xu-language/xu/blob/main/src/ui/host/phone/README.md) for prerequisites, signing and the supported UI
 profile. These commands require the Phone development compiler built from the
 0.12.3 base; the original 0.12.3 release binary does not contain this new feature.

@@ -28,4 +28,4 @@ ANDROID_HOME=/path/to/android-sdk JAVA_HOME=/path/to/jdk build/design-android/bu
 
 `model.xu` owns application data/actions, `views.xu` composes mobile components,
 and `main.xu` owns the event loop and canvas lifetime. See
-[Phone UI design](https://github.com/xulang-org/xu/blob/main/src/ui/phone/README.md) for the design and interaction contracts.
+[Phone UI design](https://github.com/xu-language/xu/blob/main/src/ui/phone/README.md) for the design and interaction contracts.

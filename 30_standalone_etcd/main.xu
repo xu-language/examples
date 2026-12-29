@@ -1,6 +1,6 @@
 @main
 
-etcd #github.com/xulang-org/packages/etcd
+etcd #github.com/xu-language/packages/etcd
 #errors
 
 fn verify_etcd_kv() {

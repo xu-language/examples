@@ -1,10 +1,10 @@
 @main
 
-fm #"github.com/xulang-org/nexus/foundation/math"
-gltf #"github.com/xulang-org/nexus/formats/gltf"
-stl #"github.com/xulang-org/nexus/formats/stl"
-modeling #"github.com/xulang-org/nexus/modeling"
-rm #"github.com/xulang-org/nexus/resources/modeling"
+fm #"github.com/xu-language/nexus/foundation/math"
+gltf #"github.com/xu-language/nexus/formats/gltf"
+stl #"github.com/xu-language/nexus/formats/stl"
+modeling #"github.com/xu-language/nexus/modeling"
+rm #"github.com/xu-language/nexus/resources/modeling"
 
 fn translate_mat4(x f64, y f64, z f64) fm.Mat4 {
     << fm.Mat4{

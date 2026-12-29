@@ -1,6 +1,6 @@
 @main
 
-memcached #github.com/xulang-org/packages/memcached
+memcached #github.com/xu-language/packages/memcached
 #os
 
 fn main() int {

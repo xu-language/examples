@@ -1,6 +1,6 @@
 @main
 
-websocket #github.com/xulang-org/packages/websocket
+websocket #github.com/xu-language/packages/websocket
 #errors
 #strings
 

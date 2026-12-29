@@ -1,6 +1,6 @@
 @main
 
-elasticsearch #github.com/xulang-org/packages/elasticsearch
+elasticsearch #github.com/xu-language/packages/elasticsearch
 #os
 
 fn main() int {

@@ -3,7 +3,7 @@
 #ui
 #ui/widgets
 #time
-demo #"github.com/xulang-org/examples/ui_demo"
+demo #"github.com/xu-language/examples/ui_demo"
 
 fn scene(events chan ui.Event) int {
     ready := demo.ready(events) >>>

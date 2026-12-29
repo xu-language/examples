@@ -2,4 +2,4 @@ module: example/standalone_grpc
 version: !ver 1.0.2
 xu: !ver 0.21.3
 require:
-  "github.com/xulang-org/packages": file:../../packages
+  "github.com/xu-language/packages": file:../../packages

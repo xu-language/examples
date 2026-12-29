@@ -1,7 +1,7 @@
 @main
 
 #database/sql
-postgres #github.com/xulang-org/packages/postgres
+postgres #github.com/xu-language/packages/postgres
 #os
 
 // PostgreSQL：XU_POSTGRES_DSN 可覆盖本地开发默认值。

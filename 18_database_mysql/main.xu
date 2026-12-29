@@ -1,7 +1,7 @@
 @main
 
 #database/sql
-mysql #github.com/xulang-org/packages/mysql
+mysql #github.com/xu-language/packages/mysql
 #os
 
 // MySQL/MariaDB：XU_MYSQL_DSN 可覆盖本地开发默认值。

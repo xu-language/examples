@@ -1,12 +1,12 @@
 # 17_database_postgres
 
-用 `database/sql` 调用 PostgreSQL。驱动由独立模块 `packages/postgres` 提供，通过 `postgres #github.com/xulang-org/packages/postgres` 导入；标准库只提供通用 SQL API 和驱动接口。
+用 `database/sql` 调用 PostgreSQL。驱动由独立模块 `packages/postgres` 提供，通过 `postgres #github.com/xu-language/packages/postgres` 导入；标准库只提供通用 SQL API 和驱动接口。
 
 本目录的 `xu.xun` 已声明本地依赖：
 
 ```xun
 require:
-  "github.com/xulang-org/packages": file:../../packages
+  "github.com/xu-language/packages": file:../../packages
 ```
 
 示例覆盖：

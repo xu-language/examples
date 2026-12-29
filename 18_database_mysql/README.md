@@ -1,12 +1,12 @@
 # 18_database_mysql
 
-用 `database/sql` 调用 MySQL 或 MariaDB。驱动由独立模块 `packages/mysql` 提供，通过 `mysql #github.com/xulang-org/packages/mysql` 导入；标准库只提供通用 SQL API 和驱动接口。
+用 `database/sql` 调用 MySQL 或 MariaDB。驱动由独立模块 `packages/mysql` 提供，通过 `mysql #github.com/xu-language/packages/mysql` 导入；标准库只提供通用 SQL API 和驱动接口。
 
 本目录的 `xu.xun` 已声明本地依赖：
 
 ```xun
 require:
-  "github.com/xulang-org/packages": file:../../packages
+  "github.com/xu-language/packages": file:../../packages
 ```
 
 示例覆盖：

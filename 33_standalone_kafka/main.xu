@@ -1,6 +1,6 @@
 @main
 
-kafka #github.com/xulang-org/packages/kafka
+kafka #github.com/xu-language/packages/kafka
 #errors
 
 fn verify_kafka_ping() {

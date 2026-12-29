@@ -1,6 +1,6 @@
 @main
 
-clickhouse #github.com/xulang-org/packages/clickhouse
+clickhouse #github.com/xu-language/packages/clickhouse
 #errors
 
 fn verify_clickhouse_basic() {

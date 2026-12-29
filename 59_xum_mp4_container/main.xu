@@ -2,12 +2,12 @@
 
 #os
 #os/mmap
-color #"github.com/xulang-org/xum/core/color"
-media #"github.com/xulang-org/xum/core/media"
-rational #"github.com/xulang-org/xum/core/rational"
-mhash #"github.com/xulang-org/xum/format/hash"
-inspect #"github.com/xulang-org/xum/format/inspect"
-mp4 #"github.com/xulang-org/xum/format/mp4"
+color #"github.com/xu-language/xum/core/color"
+media #"github.com/xu-language/xum/core/media"
+rational #"github.com/xu-language/xum/core/rational"
+mhash #"github.com/xu-language/xum/format/hash"
+inspect #"github.com/xu-language/xum/format/inspect"
+mp4 #"github.com/xu-language/xum/format/mp4"
 
 fn remove_quiet(p string) {
     os.remove(p) >>> (err) {

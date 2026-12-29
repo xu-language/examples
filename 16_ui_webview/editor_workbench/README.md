@@ -22,7 +22,7 @@ Windows 需真实 DirectWrite 命中查询。旧版 Wine 对 `HitTestTextPositio
 
 ## XUUI 接入
 
-此示例消费 [xu-ui-design](https://github.com/xulang-org/xu-ui-design) 的 `0.1.1-dev.1` 设计资源。`xuui_tokens/mod.xu` 由权威 Token JSON 生成，`design-source.json` 固定来源提交、Token 与适配器 SHA-256；保留该来源和 MIT 许可。
+此示例消费 [xu-ui-design](https://github.com/xu-language/xu-ui-design) 的 `0.1.1-dev.1` 设计资源。`xuui_tokens/mod.xu` 由权威 Token JSON 生成，`design-source.json` 固定来源提交、Token 与适配器 SHA-256；保留该来源和 MIT 许可。
 
 画布、文字、状态、输入边界、焦点、选择色与圆角使用同一份亮／暗 Token。Editor 改用 SDK `paint_styled`；主题变化更新 Styles 与背景，并标记所有相关节点重绘。Document → Dark appearance 切换主题；主题切换不重置输入内容。适配仅覆盖 Editor 与页面颜色，其他原生控件仍需对照 SDK 实际接口接入。
 

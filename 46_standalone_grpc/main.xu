@@ -1,6 +1,6 @@
 @main
 
-grpc #github.com/xulang-org/packages/grpc
+grpc #github.com/xu-language/packages/grpc
 #errors
 #strings
 

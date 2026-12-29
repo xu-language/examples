@@ -1,6 +1,6 @@
 @main
 
-mysql #github.com/xulang-org/packages/mysql
+mysql #github.com/xu-language/packages/mysql
 #database/sql/driver
 #context
 

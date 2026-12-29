@@ -1,6 +1,6 @@
 @main
 
-mqtt #github.com/xulang-org/packages/mqtt
+mqtt #github.com/xu-language/packages/mqtt
 #os
 
 fn main() int {

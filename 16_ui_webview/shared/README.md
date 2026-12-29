@@ -1,6 +1,6 @@
 # UI 示例共享辅助模块
 
-`github.com/xulang-org/examples/ui_demo` 通过各示例的 `file:../shared` 显式依赖，仅提供窗口启动、单消费者事件等待、配色及内联文字命令辅助函数。示例不需要联网下载模块。
+`github.com/xu-language/examples/ui_demo` 通过各示例的 `file:../shared` 显式依赖，仅提供窗口启动、单消费者事件等待、配色及内联文字命令辅助函数。示例不需要联网下载模块。
 
 ## 依赖构建
 

@@ -4,7 +4,7 @@
 #ui/widgets
 #ui/layout
 #time
-demo #"github.com/xulang-org/examples/ui_demo"
+demo #"github.com/xu-language/examples/ui_demo"
 
 // IDs follow the stable topology created below. All control bounds are local;
 // Editor.place receives the separate canvas rectangle for native IME geometry.

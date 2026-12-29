@@ -2,10 +2,10 @@
 
 #math
 #strconv
-mixer #"github.com/xulang-org/nexus/audio/mixer"
-fm #"github.com/xulang-org/nexus/foundation/math"
-physics3d #"github.com/xulang-org/nexus/physics3d"
-pcm #"github.com/xulang-org/nexus/resources/audio"
+mixer #"github.com/xu-language/nexus/audio/mixer"
+fm #"github.com/xu-language/nexus/foundation/math"
+physics3d #"github.com/xu-language/nexus/physics3d"
+pcm #"github.com/xu-language/nexus/resources/audio"
 
 fn fmt_f(v f64) string {
     << strconv.format_float(v, 102, 2) >>> (err) {
