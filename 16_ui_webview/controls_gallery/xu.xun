@@ -1,5 +1,5 @@
 module: example/controls_gallery
 version: !ver 0.2.1
-xu: !ver 0.21.2
+xu: !ver 0.21.3
 require:
   "github.com/xulang-org/examples/ui_demo": file:../shared
